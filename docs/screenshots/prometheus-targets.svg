@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" role="img" aria-labelledby="title desc">
+  <title id="title">Prometheus targets screenshot</title>
+  <desc id="desc">Static preview of the Prometheus targets page with Prometheus and Node Exporter targets marked up.</desc>
+  <rect width="1440" height="760" fill="#f6f7f9"/>
+  <rect x="0" y="0" width="1440" height="58" fill="#e6522c"/>
+  <text x="32" y="37" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Prometheus</text>
+  <text x="220" y="36" font-family="Inter, Arial, sans-serif" font-size="15" fill="#ffe5df">Alerts</text>
+  <text x="290" y="36" font-family="Inter, Arial, sans-serif" font-size="15" fill="#ffe5df">Graph</text>
+  <text x="360" y="36" font-family="Inter, Arial, sans-serif" font-size="15" fill="#ffffff">Status</text>
+  <rect x="88" y="94" width="1264" height="52" rx="4" fill="#ffffff" stroke="#d6dbe1"/>
+  <text x="112" y="128" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#252b33">Targets</text>
+  <rect x="88" y="170" width="1264" height="96" rx="4" fill="#ffffff" stroke="#d6dbe1"/>
+  <text x="112" y="202" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#252b33">prometheus</text>
+  <rect x="112" y="222" width="1208" height="1" fill="#e1e5ea"/>
+  <text x="112" y="248" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#596273">Endpoint</text>
+  <text x="430" y="248" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#596273">State</text>
+  <text x="560" y="248" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#596273">Labels</text>
+  <text x="112" y="286" font-family="Inter, Arial, sans-serif" font-size="14" fill="#252b33">http://prometheus:9090/metrics</text>
+  <rect x="430" y="270" width="56" height="24" rx="4" fill="#2e7d32"/>
+  <text x="448" y="287" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">UP</text>
+  <text x="560" y="286" font-family="Inter, Arial, sans-serif" font-size="14" fill="#596273">job="prometheus", instance="prometheus:9090"</text>
+  <rect x="88" y="300" width="1264" height="96" rx="4" fill="#ffffff" stroke="#d6dbe1"/>
+  <text x="112" y="332" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#252b33">node-exporter</text>
+  <rect x="112" y="352" width="1208" height="1" fill="#e1e5ea"/>
+  <text x="112" y="378" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#596273">Endpoint</text>
+  <text x="430" y="378" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#596273">State</text>
+  <text x="560" y="378" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#596273">Labels</text>
+  <text x="112" y="416" font-family="Inter, Arial, sans-serif" font-size="14" fill="#252b33">http://node-exporter:9100/metrics</text>
+  <rect x="430" y="400" width="56" height="24" rx="4" fill="#2e7d32"/>
+  <text x="448" y="417" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">UP</text>
+  <text x="560" y="416" font-family="Inter, Arial, sans-serif" font-size="14" fill="#596273">job="node-exporter", instance="node-exporter:9100"</text>
+  <rect x="88" y="438" width="1264" height="210" rx="4" fill="#ffffff" stroke="#d6dbe1"/>
+  <text x="112" y="472" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#252b33">Scrape Pool Summary</text>
+  <rect x="112" y="500" width="1208" height="42" fill="#f0f3f6"/>
+  <text x="132" y="526" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#596273">Pool</text>
+  <text x="410" y="526" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#596273">Targets</text>
+  <text x="560" y="526" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#596273">Health</text>
+  <text x="132" y="574" font-family="Inter, Arial, sans-serif" font-size="14" fill="#252b33">prometheus</text>
+  <text x="410" y="574" font-family="Inter, Arial, sans-serif" font-size="14" fill="#252b33">1</text>
+  <text x="560" y="574" font-family="Inter, Arial, sans-serif" font-size="14" fill="#2e7d32">1 / 1 up</text>
+  <text x="132" y="618" font-family="Inter, Arial, sans-serif" font-size="14" fill="#252b33">node-exporter</text>
+  <text x="410" y="618" font-family="Inter, Arial, sans-serif" font-size="14" fill="#252b33">1</text>
+  <text x="560" y="618" font-family="Inter, Arial, sans-serif" font-size="14" fill="#2e7d32">1 / 1 up</text>
+</svg>

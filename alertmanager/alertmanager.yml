@@ -1,0 +1,9 @@
+route:
+  receiver: 'default-receiver'
+  group_wait: 10s
+  group_interval: 5m
+  repeat_interval: 3h
+
+receivers:
+  - name: 'default-receiver'
+    # You can add webhook, email, or slack configs here
